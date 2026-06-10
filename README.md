@@ -1,4 +1,4 @@
-# FIFA World Cup 2026 Analytics Dashboard
+# FIFA FOOTYCAST 2026 Analytics Dashboard and Winners Prediction 
 
 A dashboard built to explore and visualize player and team performance during the FIFA World Cup 2026.
 
